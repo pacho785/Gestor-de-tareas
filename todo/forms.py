@@ -1,6 +1,6 @@
 from django import forms
-from .models import Tarea
-class TareaForm(forms.ModelForm):
+from .models import Membresia
+class MembresiaForm(forms.ModelForm):
     class Meta:
-        model=Tarea
-        fields=['tarea']
+        model = Membresia
+        fields = ['nombre', 'apellido', 'identificacion', 'telefono', 'fotoUsuario']
